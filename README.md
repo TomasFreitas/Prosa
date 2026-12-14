@@ -1,5 +1,11 @@
 # Prosa
 
+<p align="center"><img src="img/logo.svg" alt="Logo do Prosa" width="96"></p>
+
+### [▶ Abrir o Prosa no navegador](https://tomasfreitas.github.io/prosa-2011/)
+
+Não precisa instalar nada: é só clicar no link acima.
+
 Plataforma web gratuita para aprender idiomas na prática, pensada para o cenário de **2011**: antes dos aplicativos de idiomas no celular, com PC, navegador e banda larga como único caminho.
 
 Este repositório tem o **MVP funcional** (protótipo navegável) e a **documentação** de requisitos e modelagem.
