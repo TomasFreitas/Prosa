@@ -1,10 +1,16 @@
-# Prosa
+<div align="center">
 
-<p align="center"><img src="img/logo.svg" alt="Logo do Prosa" width="96"></p>
+# 💬 Prosa
 
-### [▶ Abrir o Prosa no navegador](https://tomasfreitas.github.io/prosa-2011/)
+**Aprenda idiomas conversando, em cenas do dia a dia.**
 
-Não precisa instalar nada: é só clicar no link acima.
+[![Abrir agora](https://img.shields.io/badge/▶_ABRIR_AGORA-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/prosa-2011/)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+[![Tela inicial](docs/screenshots/inicio.png)](https://tomasfreitas.github.io/prosa-2011/)
+
+</div>
 
 Plataforma web gratuita para aprender idiomas na prática, pensada para o cenário de **2011**: antes dos aplicativos de idiomas no celular, com PC, navegador e banda larga como único caminho.
 
