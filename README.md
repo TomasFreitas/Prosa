@@ -4,11 +4,11 @@
 
 **Aprenda idiomas conversando, em cenas do dia a dia.**
 
-[![Abrir agora](https://img.shields.io/badge/▶_ABRIR_AGORA-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/prosa-2011/)
+[![Abrir agora](https://img.shields.io/badge/▶_ABRIR_AGORA-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/Prosa/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-[![Tela inicial](docs/screenshots/inicio.png)](https://tomasfreitas.github.io/prosa-2011/)
+[![Tela inicial](docs/screenshots/inicio.png)](https://tomasfreitas.github.io/Prosa/)
 
 </div>
 
@@ -52,7 +52,7 @@ python -m http.server 8000
 ## Estrutura de pastas
 
 ```
-prosa-2011/
+Prosa/
 ├── img/logo.svg          # logo da marca
 ├── index.html            # esqueleto da página
 ├── css/
@@ -157,26 +157,26 @@ git commit -m "documentação de requisitos e modelagem"
 Enviar para o GitHub (troque `SEU-USUARIO`):
 
 ```bash
-git remote add origin https://github.com/SEU-USUARIO/prosa-2011.git
+git remote add origin https://github.com/SEU-USUARIO/Prosa.git
 git push -u origin main
 ```
 
 Ou, com o GitHub CLI, criando o repositório e enviando de uma vez:
 
 ```bash
-gh repo create prosa-2011 --public --source=. --remote=origin --push
+gh repo create Prosa --public --source=. --remote=origin --push
 ```
 
 Publicar no GitHub Pages:
 
 ```bash
-gh api -X POST repos/SEU-USUARIO/prosa-2011/pages -f "source[branch]=main" -f "source[path]=/"
+gh api -X POST repos/SEU-USUARIO/Prosa/pages -f "source[branch]=main" -f "source[path]=/"
 ```
 
 Sem o CLI: no repositório, abra **Settings → Pages**, em *Build and deployment* escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`, e salve. Em um ou dois minutos o site fica em:
 
 ```
-https://SEU-USUARIO.github.io/prosa-2011/
+https://SEU-USUARIO.github.io/Prosa/
 ```
 
 Para atualizar depois:
