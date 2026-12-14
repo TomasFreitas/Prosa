@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="144" height="144" role="img" aria-label="Prosa">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17808f"/>
+      <stop offset="1" stop-color="#0a4754"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M10 2h16a8 8 0 0 1 8 8v11a8 8 0 0 1-8 8H16.5L8 34.5V29.2A8 8 0 0 1 2 21V10a8 8 0 0 1 8-8z"/>
+  <path fill="#fff" fill-rule="evenodd" d="M12.5 9h7.2a5.6 5.6 0 0 1 0 11.2H16V27h-3.5zM16 12.2v4.8h3.4a2.4 2.4 0 0 0 0-4.8z"/>
+  <circle cx="29" cy="8" r="4.6" fill="#f2a93b" stroke="#faf6ef" stroke-width="1.8"/>
+</svg>
